@@ -229,7 +229,7 @@ inline void CAnimObject::SetData_t(const CTFileName& fnmAnim)
 
 __forceinline CAnimDataPtr CAnimObject::GetData()
 {
-  return CAnimDataPtr(CAnimObject_ao_AnimData(C_Handle()));
+  return CAnimDataPtr((*CAnimObject_ao_AnimData(C_Handle())));
 }
 
 inline FLOAT CAnimObject::GetCurrentAnimLength() const

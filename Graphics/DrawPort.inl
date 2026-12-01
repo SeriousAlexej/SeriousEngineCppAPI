@@ -74,22 +74,22 @@ inline CDrawPort::~CDrawPort()
 
 __forceinline CRaster CDrawPort::dp_Raster()
 {
-  return CRaster(CDrawPort_dp_Raster(mp_handle));
+  return CRaster((*CDrawPort_dp_Raster(mp_handle)));
 }
 
 __forceinline const CRaster CDrawPort::dp_Raster() const
 {
-  return CRaster(CDrawPort_dp_Raster((CDrawPort_*)mp_handle));
+  return CRaster((*CDrawPort_dp_Raster((CDrawPort_*)mp_handle)));
 }
 
 __forceinline CFontDataPtr CDrawPort::dp_FontData()
 {
-  return CDrawPort_dp_FontData(mp_handle);
+  return (*CDrawPort_dp_FontData(mp_handle));
 }
 
 __forceinline const CFontDataPtr CDrawPort::dp_FontData() const
 {
-  return CDrawPort_dp_FontData((CDrawPort_*)mp_handle);
+  return (*CDrawPort_dp_FontData((CDrawPort_*)mp_handle));
 }
 
 inline void CDrawPort::SetOrtho() const
