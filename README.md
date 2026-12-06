@@ -101,7 +101,7 @@ The loop variable is a container-specific pointer wrapper, not a `TPointer` dire
 
 Two container-side changes go along with this:
 
-* `operator[]` on engine arrays (dynamic arrays, `CList`-style stocks) yields a pointer wrapper now, so use `arr[i]->member` instead of `arr[i].member`.
+* `operator[]` on engine arrays (`CDynamicArray`, `CStaticArray` etc) yields a pointer wrapper now, so use `arr[i]->member` instead of `arr[i].member`.
 * The old manual `arr.Lock()` / `arr.Unlock()` pair is gone - delete those calls.
 
 ### 3. Singletons: member calls become free functions
